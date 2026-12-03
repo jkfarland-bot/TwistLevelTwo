@@ -50,8 +50,8 @@ related_formalizations:
     relationship: "builds-on"
     note: >-
       AlternatingQuadratic: a Lean 4 formalization of the alternating quadratic floor sum modulo 4.
-      https://github.com/jkfarland-bot/AlternatingQuadratic, commit b982337 (v1.0.1). Supplies hB, S_eq, sum_zmod and
-      six_sum_sq (through BandIndex).
+      https://github.com/jkfarland-bot/AlternatingQuadratic, commit b982337 (Lean sources of v1.0.1). Supplies hB, S_eq,
+      sum_zmod and six_sum_sq (through BandIndex).
 
 status:
   scope: >-
@@ -100,7 +100,10 @@ review:
     The definitions in Challenge.lean are copied verbatim from the development and compared by Comparator, bodies
     included. Section 6 of the note lists the statement that each theorem of Challenge.lean formalizes. The scripts in
     numerics/ check the statements over a finite range; they are not part of the formal verification. No external
-    referee has reviewed the note or the formalization.
+    referee has reviewed the note or the formalization. On 3 December 2026 every theorem and definition of
+    Challenge.lean was compared with the note by an independent reviewer, a separate instance of Claude Sonnet
+    (Anthropic) with no part in writing the development; its report is review/challenge_review_2026-12-03.md. It
+    approved the statements with notes and found no discrepancy.
 
 alignment:
   namespace: "TwistLevelTwo"
