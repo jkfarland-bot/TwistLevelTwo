@@ -1,0 +1,47 @@
+{
+  "title": "TwistLevelTwo: a Lean 4 formalization of the Legendre twist of the level-two band sum",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Farland, Joseph S.",
+      "orcid": "0009-0007-6809-804X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24795415",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/jkfarland-bot/BandIndex",
+      "relation": "requires",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24796053",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/jkfarland-bot/TwistLevelTwo",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "Legendre symbol",
+    "quartic characters",
+    "Bernoulli numbers",
+    "class numbers",
+    "formal verification"
+  ],
+  "description": "Lean 4 / Mathlib formalization accompanying the note 'The Legendre twist of the level-two band sum: an L-value exactly when a quartic character exists'. For an odd prime p let b(n) = floor(n^2/p) and T(p) = sum_{0<n<p} (n/p) i^b(n). The formalization proves the half sum of an odd character, S_psi(1/2) = (conj psi(2) - 2) B_(1,psi); the existence of a quartic character psi (psi^2 = (./p)) for p = 1 (mod 4), with psi(2) = i for p = 5 (mod 8), and psi(-1) = (-1)^((p-1)/4); the quartic form T(p) = (1 + i) sum_{r in QR} psi(r) i^(-r); T(p) = 4 Re S_psi(1/4) and B_(1,psi chi_-4) = -2 S_psi(1/4) for p = 1 (mod 8); T(p) = 2i(2k - t) for p = 5 (mod 8), with B_(1,psi) = k + it; and for p = 3 (mod 4), p > 3, the first form T(p) = (1 + i) sum_{s in QR} (-1)^s i^<s^2>, the identity 6 sum_{n in QR} b(n) = (p-1)(p-2) - 3(p-1) hB(p), the oddness of hB(p), and Re T = (2 - (2/p)) hB(p), Im T = -1 (mod 4). Class numbers appear only in the Bernoulli form hB(p); Dirichlet's formula hB(p) = h(-p) is quoted, not formalized. Challenge.lean imports only Mathlib, restating the definitions it uses from BandIndex and AlternatingQuadratic; statements are checked against the proofs by Lean's comparator, with definition bodies compared, and replayed in the Lean, nanoda and con-ron kernels. No sorry, no native_decide; standard axioms only.",
+  "notes": "AI assistance: the Lean code and the scripts in the folder numerics were drafted and repaired by Claude (Anthropic), an AI model, and compiled locally with lake. Every proof is checked by the Lean kernel, and Lean's comparator checks the statements against the proofs. An independent instance of Claude Sonnet compared the statements with the note (review/). The author, Joseph S. Farland, chose the scope, directed the work, and is responsible for the contents. No external human reviewer has checked the formalization."
+}
