@@ -10,7 +10,7 @@ rev = "v4.35.0"
 [[require]]
 name = "BandIndex"
 git = "https://github.com/jkfarland-bot/BandIndex"
-rev = "23cbfd605df5ba6fe74dad3a3d9d3d0e1977446b"
+rev = "b6e202cbe3d335a2ad78291f43c4cf42cb64f40c"
 
 [[lean_lib]]
 name = "TwistLevelTwo"

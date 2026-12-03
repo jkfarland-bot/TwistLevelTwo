@@ -45,8 +45,8 @@ lake build
 ./scripts/verify-comparator.sh   # needs bubblewrap
 ```
 
-Toolchain `leanprover/lean4:v4.35.0`, Mathlib `v4.35.0`. Depends on BandIndex at commit `23cbfd6`, which pins
-AlternatingQuadratic at `088fdf4`.
+Toolchain `leanprover/lean4:v4.35.0`, Mathlib `v4.35.0`. Depends on BandIndex at commit `b6e202c`, which pins
+AlternatingQuadratic at `b982337` (v1.0.1).
 
 ## AI assistance
 
