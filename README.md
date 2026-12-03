@@ -28,7 +28,7 @@ the Bernoulli form of the class number from [AlternatingQuadratic](https://githu
 - `tw_eq_re_im`, `tw_three_congr`: `T(p) = twRe + i twIm`, and for `p ≡ 3 (mod 4)`, `p > 3`,
   `twRe ≡ (2 - (2/p)) hB(p)` and `twIm ≡ -1 (mod 4)`: the conjugate of the untwisted sum modulo 4.
 
-`Challenge.lean` restates the definitions and the statements; `Solution.lean` imports the proofs in `TwistLevelTwo/`.
+`TwistLevelTwo/Challenge.lean` restates the definitions and the statements; `Solution.lean` imports the proofs in `TwistLevelTwo/`.
 Lean's comparator checks the statements against the proofs, which are replayed in the Lean, nanoda and con-ron kernels
 (`scripts/verify-comparator.sh`). No `sorry`, no `native_decide`; standard axioms only.
 

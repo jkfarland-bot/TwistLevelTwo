@@ -1,5 +1,5 @@
 {
-  "challenge_module": "Challenge",
+  "challenge_module": "TwistLevelTwo.Challenge",
   "solution_module": "Solution",
   "theorem_names": [
     "TwistLevelTwo.alt_half",
