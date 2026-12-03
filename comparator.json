@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TwistLevelTwo.alt_half",
+    "TwistLevelTwo.half_sum_odd",
+    "TwistLevelTwo.inv_apply_eq_conj",
+    "TwistLevelTwo.hsum_eq_bern",
+    "TwistLevelTwo.fibre_sum_C",
+    "TwistLevelTwo.exists_quartic",
+    "TwistLevelTwo.exists_quartic_two",
+    "TwistLevelTwo.chi_mul_quartic",
+    "TwistLevelTwo.quartic_neg_one",
+    "TwistLevelTwo.two_tw_one",
+    "TwistLevelTwo.tw_one_QR",
+    "TwistLevelTwo.tw_one_eight",
+    "TwistLevelTwo.bern4_one_eight",
+    "TwistLevelTwo.tw_five_eight",
+    "TwistLevelTwo.tw_five_eight_closed",
+    "TwistLevelTwo.tw_three_first",
+    "TwistLevelTwo.six_sum_QR_b",
+    "TwistLevelTwo.hB_odd",
+    "TwistLevelTwo.tw_eq_re_im",
+    "TwistLevelTwo.tw_three_congr"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

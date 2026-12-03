@@ -1,0 +1,192 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "TwistLevelTwo: the Legendre twist of the level-two band sum"
+  description: >-
+    For an odd prime p let b(n) = floor(n^2/p) and T(p) = sum_{0<n<p} (n/p) i^b(n), the Legendre twist of the
+    level-two band sum. A quartic character is a character psi of ZMod p with values in C and psi(a)^2 = (a/p). The
+    development proves the half sum of an odd character, S_psi(1/2) = (conj psi(2) - 2) B_(1,psi); the existence of a
+    quartic character for p = 1 (mod 4), with psi(2) = i for p = 5 (mod 8), and psi(-1) = (-1)^((p-1)/4); the quartic
+    form T(p) = (1 + i) sum_{r in QR} psi(r) i^(-r) for p = 1 (mod 4); T(p) = 4 Re S_psi(1/4) and
+    B_(1,psi chi_-4) = -2 S_psi(1/4) for p = 1 (mod 8); T(p) = -2i Re[(conj psi(2) - 2) B_(1,psi)] = 2i(2k - t) for
+    p = 5 (mod 8), with psi(2) = i and B_(1,psi) = k + it; and for p = 3 (mod 4), p > 3, the first form
+    T(p) = (1 + i) sum_{s in QR} (-1)^s i^<s^2>, the identity 6 sum_{n in QR} b(n) = (p-1)(p-2) - 3(p-1) hB(p), the
+    oddness of hB(p), and the congruences Re T = (2 - (2/p)) hB(p) and Im T = -1 (mod 4).
+  authors:
+    - "Joseph S. Farland"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Joseph S. Farland"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A15", "11L10", "11R29", "68V20"]
+
+sources:
+  - title: "The Legendre twist of the level-two band sum: an L-value exactly when a quartic character exists"
+    authors:
+      - "Joseph S. Farland"
+    type: "article"
+    location: "Preprint, Zenodo, 2026"
+    relationship: "formalizes"
+    note: >-
+      The companion note. Formalized: Lemmas 2.2, 2.3, 2.4, 3.2, Propositions 2.5, 3.1, 3.3, 5.1, 5.2 and Theorems 4.1,
+      4.3, 4.4, 5.3 (Lemma 4.2 inside the development; Lemma 2.1 in BandIndex). Not formalized: Dirichlet's class
+      number formula (quoted), the identification of B_(1,psi) and B_(1,psi chi_-4) with L-values, Remark 5.4 (a
+      sketch), Theorem 5.5 (a computation) and Observation 5.6.
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+  - title: "BandIndex: a Lean 4 formalization of the band index modulo four and half-range Jacobsthal sums"
+    authors:
+      - "Joseph S. Farland"
+    type: "software"
+    location: "https://github.com/jkfarland-bot/BandIndex, commit 23cbfd6"
+    relationship: "builds_on"
+    note: >-
+      Supplies leg, qsum, hsum, the collapse, the reflection, sum_reflect, split_refl, split_parity, sum_even_part,
+      char_sub, char_two_mul, transfer, the integer fibre count, S_eq_sum, sum_leg, chi_two_val and level_two_three.
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+  - title: "AlternatingQuadratic: a Lean 4 formalization of the alternating quadratic floor sum modulo 4"
+    authors:
+      - "Joseph S. Farland"
+    type: "software"
+    location: "https://github.com/jkfarland-bot/AlternatingQuadratic, commit 088fdf4"
+    relationship: "builds_on"
+    note: "Supplies hB, S_eq, sum_zmod and six_sum_sq (through BandIndex)."
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+
+status:
+  scope: >-
+    Formalized: the half sum of an odd character; quartic characters (existence, the normalization psi(2) = i, psi(-1));
+    the quartic form and the evaluations at p = 1 and 5 (mod 8), including B_(1,psi chi_-4); the first form, the sum
+    of the band index over the residues, the oddness of hB and the congruences at p = 3 (mod 4). Not formalized:
+    Dirichlet's class number formula, the L-value interpretation, the Hasse-Davenport sketch, the determinant
+    certificates and the observation modulo 8.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude.ai with code execution"
+      tool_setup: >-
+        AI-assisted: the Lean code was drafted and repaired by Claude against the note's statements and proofs,
+        compiled locally with lake, and checked with Palomar's lake comparator script.
+      cost:
+        wall_time: "about three hours"
+        spend_usd: "subscription-based"
+        hardware: "API-only plus a cloud container"
+      prompting_notes: "The model was asked to formalize the note's statements without sorry or native_decide."
+  spend_usd: "subscription-based"
+  notes: >-
+    The author chose the scope: the Legendre twist in every residue class, with class numbers in their Bernoulli forms,
+    Dirichlet's formula quoted, and the certificates against class number formulas left to a script.
+
+fidelity:
+  divergences: >-
+    The twist is tw p = sum over n in [1, p-1] of (n/p) i^(n^2/p), with natural-number division. Class numbers appear
+    only as hB(p) = -(1/p) sum_{a<p} a (a/p). A quartic character is a hypothesis forall a, psi a ^ 2 = (a/p) on
+    psi : MulChar (ZMod p) C; either quartic character satisfies it. B_(1,psi) is (1/p) sum_{a=1}^{p-1} a psi(a) and
+    B_(1,psi chi_-4) is (1/4p) sum_{n=1}^{4p} n psi(n) chi_4(n), with Mathlib's ZMod.χ₄; neither is identified with an
+    L-value. The quadratic residues QR p are the filter of [1, p-1] by (a/p) = 1. i^(-r) is written i^(3r). The
+    coordinates of T(p) are twRe and twIm, sums of (n/p) times integer real and imaginary parts of i^b(n). The
+    half-sum identity is stated with p cleared, and for complex characters with the conjugate.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Joseph S. Farland"
+  notes: >-
+    The definitions in Challenge.lean are copied verbatim from the development and compared by Comparator, bodies
+    included. Section 6 of the note lists the statement that each theorem of Challenge.lean formalizes. The scripts in
+    numerics/ check the statements over a finite range; they are not part of the formal verification. No external
+    referee has reviewed the note or the formalization.
+
+alignment:
+  namespace: "TwistLevelTwo"
+  statements:
+    - source: "Lemma 2.2"
+      lean: "TwistLevelTwo.fibre_sum_C"
+      module: "Challenge"
+      status: "proved"
+    - source: "Lemma 2.3"
+      lean: "TwistLevelTwo.alt_half"
+      module: "Challenge"
+      status: "proved"
+    - source: "Lemma 2.4"
+      lean: "TwistLevelTwo.inv_apply_eq_conj"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 2.5, first identity"
+      lean: "TwistLevelTwo.half_sum_odd"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 2.5, second identity"
+      lean: "TwistLevelTwo.hsum_eq_bern"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 3.1, p = 1 (mod 4)"
+      lean: "TwistLevelTwo.exists_quartic"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 3.1, p = 5 (mod 8)"
+      lean: "TwistLevelTwo.exists_quartic_two"
+      module: "Challenge"
+      status: "proved"
+    - source: "Lemma 3.2"
+      lean: "TwistLevelTwo.chi_mul_quartic"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 3.3"
+      lean: "TwistLevelTwo.quartic_neg_one"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 4.1, first form"
+      lean: "TwistLevelTwo.two_tw_one"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 4.1, sum over the residues"
+      lean: "TwistLevelTwo.tw_one_QR"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 4.3, the twist"
+      lean: "TwistLevelTwo.tw_one_eight"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 4.3, the Bernoulli number"
+      lean: "TwistLevelTwo.bern4_one_eight"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 4.4, the two forms"
+      lean: "TwistLevelTwo.tw_five_eight"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 4.4, the closed form"
+      lean: "TwistLevelTwo.tw_five_eight_closed"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 5.1"
+      lean: "TwistLevelTwo.tw_three_first"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 5.2, the sum"
+      lean: "TwistLevelTwo.six_sum_QR_b"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 5.2, the parity"
+      lean: "TwistLevelTwo.hB_odd"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 5.3, the coordinates"
+      lean: "TwistLevelTwo.tw_eq_re_im"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 5.3, the congruences"
+      lean: "TwistLevelTwo.tw_three_congr"
+      module: "Challenge"
+      status: "proved"

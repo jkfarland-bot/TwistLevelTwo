@@ -1,0 +1,10 @@
+13015 primes p = 3 mod 4, 7 <= p <= 299983; mod 4 failures: 0
+Re tw mod 8
+  key (p mod 64, h mod 32): not a function; witness primes 83 and 211
+  key (p mod 64, h mod 32, other coordinate mod 8): not a function; witness primes 83 and 211
+Im tw mod 8
+  key (p mod 64, h mod 32): not a function; witness primes 139 and 331
+  key (p mod 64, h mod 32, other coordinate mod 8): not a function; witness primes 239 and 751
+second bits by p mod 8: (count of 0, count of 1)
+  p = 3 mod 8 (6493 primes): Re bit 3309, 3184;  Im bit 3243, 3250
+  p = 7 mod 8 (6522 primes): Re bit 3189, 3333;  Im bit 3276, 3246

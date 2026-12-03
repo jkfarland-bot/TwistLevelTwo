@@ -1,0 +1,4 @@
+p = 1 mod 8, both quartic characters: 202 cases (primes below 3000)
+p = 5 mod 8, both quartic characters: 220 cases (primes below 3000)
+p = 3 mod 4, 7 <= p < 6000: 398 primes
+failures: 0
