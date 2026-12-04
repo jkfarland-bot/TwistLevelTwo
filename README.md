@@ -1,7 +1,11 @@
 # TwistLevelTwo
 
 Lean 4 / Mathlib formalization accompanying J. S. Farland, *The Legendre twist of the level-two band sum: an L-value
-exactly when a quartic character exists* (preprint, Zenodo, 2026).
+exactly when a quartic character exists* (preprint, Zenodo, 2026,
+[doi:10.5281/zenodo.24804413](https://doi.org/10.5281/zenodo.24804413)).
+
+Software DOI (all versions): [10.5281/zenodo.24802733](https://doi.org/10.5281/zenodo.24802733); v1.0.0:
+[10.5281/zenodo.24802734](https://doi.org/10.5281/zenodo.24802734).
 
 For an odd prime `p` let `b(n) = ⌊n²/p⌋` (the band index) and `T(p) = ∑_{n=1}^{p-1} (n/p) i^{b(n)}`, the Legendre twist
 of the level-two band sum of [BandIndex](https://github.com/jkfarland-bot/BandIndex). For a character `ψ` of `ZMod p`,
