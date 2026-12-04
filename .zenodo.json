@@ -21,10 +21,15 @@
       "resource_type": "software"
     },
     {
-      "identifier": "https://github.com/jkfarland-bot/BandIndex",
+      "identifier": "10.5281/zenodo.24795834",
       "relation": "requires",
-      "scheme": "url",
+      "scheme": "doi",
       "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24802000",
+      "relation": "references",
+      "scheme": "doi"
     },
     {
       "identifier": "10.5281/zenodo.24796053",

@@ -43,9 +43,9 @@ related_formalizations:
     relationship: "builds-on"
     note: >-
       BandIndex: a Lean 4 formalization of the band index modulo four and half-range Jacobsthal sums.
-      https://github.com/jkfarland-bot/BandIndex, commit b6e202c. Supplies leg, qsum, hsum, the collapse, the
-      reflection, sum_reflect, split_refl, split_parity, sum_even_part, char_sub, char_two_mul, transfer, the integer
-      fibre count, S_eq_sum, sum_leg, chi_two_val and level_two_three.
+      https://github.com/jkfarland-bot/BandIndex, commit b6e202c; doi:10.5281/zenodo.24795834. Supplies leg, qsum, hsum,
+      the collapse, the reflection, sum_reflect, split_refl, split_parity, sum_even_part, char_sub, char_two_mul,
+      transfer, the integer fibre count, S_eq_sum, sum_leg, chi_two_val and level_two_three.
   - id: "https://github.com/jkfarland-bot/AlternatingQuadratic"
     relationship: "builds-on"
     note: >-

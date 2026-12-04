@@ -8,7 +8,9 @@ Software DOI (all versions): [10.5281/zenodo.24802733](https://doi.org/10.5281/z
 [10.5281/zenodo.24802734](https://doi.org/10.5281/zenodo.24802734).
 
 For an odd prime `p` let `b(n) = ⌊n²/p⌋` (the band index) and `T(p) = ∑_{n=1}^{p-1} (n/p) i^{b(n)}`, the Legendre twist
-of the level-two band sum of [BandIndex](https://github.com/jkfarland-bot/BandIndex). For a character `ψ` of `ZMod p`,
+of the level-two band sum of [BandIndex](https://github.com/jkfarland-bot/BandIndex) (software
+[doi:10.5281/zenodo.24795834](https://doi.org/10.5281/zenodo.24795834), preprint
+[doi:10.5281/zenodo.24802000](https://doi.org/10.5281/zenodo.24802000)). For a character `ψ` of `ZMod p`,
 `S_ψ(1/4)` and `S_ψ(1/2)` are its sums over `[1, ⌊(p-1)/4⌋]` and `[1, (p-1)/2]`, and `B_{1,ψ} = (1/p) ∑_{a<p} a ψ(a)`.
 A *quartic character* is a `ψ : MulChar (ZMod p) ℂ` with `ψ(a)² = (a/p)` for all `a`. `hB(p) = -(1/p) ∑_{a<p} a (a/p)` is
 the Bernoulli form of the class number from [AlternatingQuadratic](https://github.com/jkfarland-bot/AlternatingQuadratic).
