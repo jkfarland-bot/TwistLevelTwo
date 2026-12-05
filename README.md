@@ -37,7 +37,7 @@ the Bernoulli form of the class number from [AlternatingQuadratic](https://githu
   `twIm = ∑ (n/p) s(b(n))`, where `c`, `s` are the real and imaginary parts of `i^k`; and for `p ≡ 3 (mod 4)`, `p > 3`,
   `twRe ≡ (2 - (2/p)) hB(p)` and `twIm ≡ -1 (mod 4)`: the conjugate of the untwisted sum modulo 4.
 
-`TwistLevelTwo/Challenge.lean` restates the definitions and the statements; `Solution.lean` imports the proofs in `TwistLevelTwo/`.
+`TwistLevelTwo/Challenge.lean` restates the definitions and the statements; `TwistLevelTwo/Solution.lean` imports the proofs in `TwistLevelTwo/`.
 Lean's comparator checks the statements against the proofs, which are replayed in the Lean, nanoda and con-ron kernels
 (`scripts/verify-comparator.sh`). No `sorry`, no `native_decide`; standard axioms only.
 

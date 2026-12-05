@@ -21,4 +21,4 @@ roots = ["TwistLevelTwo.Challenge"]
 
 [[lean_lib]]
 name = "Solution"
-roots = ["Solution"]
+roots = ["TwistLevelTwo.Solution"]

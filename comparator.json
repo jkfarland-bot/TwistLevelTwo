@@ -1,6 +1,6 @@
 {
   "challenge_module": "TwistLevelTwo.Challenge",
-  "solution_module": "Solution",
+  "solution_module": "TwistLevelTwo.Solution",
   "theorem_names": [
     "TwistLevelTwo.alt_half",
     "TwistLevelTwo.half_sum_odd",

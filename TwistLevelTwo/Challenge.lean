@@ -8,7 +8,7 @@ public import Mathlib
 # The Legendre twist of the level-two band sum (statements)
 
 This file is the statement surface for Lean's comparator. It restates the definitions of `TwistLevelTwo/Defs.lean` and
-states each result with `sorry`; `Solution.lean` proves every statement with the same name and type, using the
+states each result with `sorry`; `TwistLevelTwo/Solution.lean` proves every statement with the same name and type, using the
 development in `TwistLevelTwo/`. `BandIndex` supplies the Legendre symbol `leg p n`, the quarter and half sums
 `qsum p ψ` and `hsum p ψ` of a character; `AlternatingQuadratic` supplies `hB p = -(1/p) ∑_{a<p} a (a/p)`, the
 Bernoulli form of the class number `h(-p)`. These definitions are restated below. A *quartic character* is a `ψ : MulChar (ZMod p) ℂ` with `ψ(a)² = (a/p)`
