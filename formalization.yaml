@@ -4,15 +4,15 @@ version: "v0.4"
 project:
   name: "TwistLevelTwo: the Legendre twist of the level-two band sum"
   description: >-
-    For an odd prime p let b(n) = floor(n^2/p) and T(p) = sum_{0<n<p} (n/p) i^b(n), the Legendre twist of the
-    level-two band sum. A quartic character is a character psi of ZMod p with values in C and psi(a)^2 = (a/p). The
-    development proves the half sum of an odd character, S_psi(1/2) = (conj psi(2) - 2) B_(1,psi); the existence of a
-    quartic character for p = 1 (mod 4), with psi(2) = i for p = 5 (mod 8), and psi(-1) = (-1)^((p-1)/4); the quartic
-    form T(p) = (1 + i) sum_{r in QR} psi(r) i^(-r) for p = 1 (mod 4); T(p) = 4 Re S_psi(1/4) and
-    B_(1,psi chi_-4) = -2 S_psi(1/4) for p = 1 (mod 8); T(p) = -2i Re[(conj psi(2) - 2) B_(1,psi)] = 2i(2k - t) for
-    p = 5 (mod 8), with psi(2) = i and B_(1,psi) = k + it; and for p = 3 (mod 4), p > 3, the first form
-    T(p) = (1 + i) sum_{s in QR} (-1)^s i^<s^2>, the identity 6 sum_{n in QR} b(n) = (p-1)(p-2) - 3(p-1) hB(p), the
-    oddness of hB(p), and the congruences Re T = (2 - (2/p)) hB(p) and Im T = -1 (mod 4).
+    For an odd prime p let b(n) = floor(n^2/p) and T(p) = sum_{0<n<p} (n/p) i^b(n), the Legendre twist of the level-two
+    band sum. A quartic character is a character psi of ZMod p with values in C and psi(a)^2 = (a/p). The development
+    proves the half sum of an odd character, S_psi(1/2) = (conj psi(2) - 2) B_(1,psi); the existence of a quartic
+    character for p = 1 (mod 4), with psi(2) = i for p = 5 (mod 8), and psi(-1) = (-1)^((p-1)/4); for p = 1 (mod 4) and
+    every quartic character psi, the quartic form T(p) = (1 + i) sum_{r in QR} psi(r) i^(-r); T(p) = 4 Re S_psi(1/4) and
+    B_(1,psi chi_-4) = -2 S_psi(1/4) for p = 1 (mod 8) and every quartic psi; T(p) = -2i Re[(conj psi(2) - 2) B_(1,psi)]
+    for p = 5 (mod 8) and every quartic psi, which is 2i(2k - t) when psi(2) = i and B_(1,psi) = k + it; and for p = 3
+    (mod 4), p > 3, the first form T(p) = (1 + i) sum_{s in QR} (-1)^s i^<s^2>, the identity 6 sum_{n in QR} b(n) =
+    (p-1)(p-2) - 3(p-1) hB(p), the oddness of hB(p), and the congruences Re T = (2 - (2/p)) hB(p) and Im T = -1 (mod 4).
   authors:
     - "Joseph S. Farland"
   license: "Apache-2.0"

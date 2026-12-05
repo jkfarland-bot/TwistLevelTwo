@@ -23,15 +23,18 @@ the Bernoulli form of the class number from [AlternatingQuadratic](https://githu
 - `exists_quartic`, `exists_quartic_two`, `chi_mul_quartic`, `quartic_neg_one`: a quartic character exists for
   `p ≡ 1 (mod 4)`, can be taken with `ψ(2) = i` for `p ≡ 5 (mod 8)`, satisfies `(a/p) ψ(a) = ψ⁻¹(a)`, and has
   `ψ(-1) = 1` or `-1` according as `p ≡ 1` or `5 (mod 8)`.
-- `two_tw_one`, `tw_one_QR`: for `p ≡ 1 (mod 4)`, `T(p) = (1 + i) ∑_{r ∈ QR} ψ(r) i^{-r}`.
-- `tw_one_eight`, `bern4_one_eight`: for `p ≡ 1 (mod 8)`, `T(p) = 4 Re S_ψ(1/4) = -2 Re B_{1,ψχ₋₄}`, with
-  `B_{1,ψχ₋₄} = -2 S_ψ(1/4)`.
-- `tw_five_eight`, `tw_five_eight_closed`: for `p ≡ 5 (mod 8)`, `T(p) = -2i Re[(conj ψ(2) - 2) B_{1,ψ}]`, and
-  `T(p) = 2i(2k - t)` when `ψ(2) = i` and `B_{1,ψ} = k + it`.
-- `tw_three_first`: for `p ≡ 3 (mod 4)`, `T(p) = (1 + i) ∑_{s ∈ QR} (-1)^s i^{⟨s²⟩}`.
+- `two_tw_one`, `tw_one_QR`: for `p ≡ 1 (mod 4)` and every quartic character `ψ`,
+  `T(p) = (1 + i) ∑_{r ∈ QR} ψ(r) i^{-r}`, with `QR` the quadratic residues in `[1, p-1]`.
+- `tw_one_eight`, `bern4_one_eight`: for `p ≡ 1 (mod 8)` and every quartic character `ψ`,
+  `T(p) = 4 Re S_ψ(1/4) = -2 Re B_{1,ψχ₋₄}`, with `B_{1,ψχ₋₄} = (1/4p) ∑_{n≤4p} n ψ(n) χ₋₄(n) = -2 S_ψ(1/4)`.
+- `tw_five_eight`, `tw_five_eight_closed`: for `p ≡ 5 (mod 8)` and every quartic character `ψ`,
+  `T(p) = -2i Re[(conj ψ(2) - 2) B_{1,ψ}]`; and `T(p) = 2i(2k - t)` when moreover `ψ(2) = i` and `B_{1,ψ} = k + it`.
+- `tw_three_first`: for `p ≡ 3 (mod 4)`, `T(p) = (1 + i) ∑_{s ∈ QR} (-1)^s i^{⟨s²⟩}`, with `⟨s²⟩` the least
+  nonnegative residue of `s²` modulo `p`.
 - `six_sum_QR_b`, `hB_odd`: for `p ≡ 3 (mod 4)`, `p > 3`, `6 ∑_{n ∈ QR} b(n) = (p-1)(p-2) - 3(p-1) hB(p)`, and `hB(p)`
   is odd.
-- `tw_eq_re_im`, `tw_three_congr`: `T(p) = twRe + i twIm`, and for `p ≡ 3 (mod 4)`, `p > 3`,
+- `tw_eq_re_im`, `tw_three_congr`: `T(p) = twRe + i twIm` with the integers `twRe = ∑ (n/p) c(b(n))` and
+  `twIm = ∑ (n/p) s(b(n))`, where `c`, `s` are the real and imaginary parts of `i^k`; and for `p ≡ 3 (mod 4)`, `p > 3`,
   `twRe ≡ (2 - (2/p)) hB(p)` and `twIm ≡ -1 (mod 4)`: the conjugate of the untwisted sum modulo 4.
 
 `TwistLevelTwo/Challenge.lean` restates the definitions and the statements; `Solution.lean` imports the proofs in `TwistLevelTwo/`.
