@@ -20,11 +20,11 @@ open Finset
 /-!
 ## Definitions of the dependencies BandIndex and AlternatingQuadratic
 
-Restated verbatim from `BandIndex/Defs.lean` (commit b6e202c) and `AlternatingQuadratic/Defs.lean`
-(commit b982337), so that this file imports only Mathlib; Comparator checks them against the dependencies' own
-definitions, bodies included. AlternatingQuadratic's definitions come after TwistLevelTwo's own, just before the
-statements: `BandIndex/Defs.lean` and `TwistLevelTwo/Defs.lean` do not see its instance `neZero_of_fact_prime`, and
-the files that prove the statements do.
+Restated verbatim from `BandIndex/Defs.lean` (commit b6e202c) and `AlternatingQuadratic/Defs.lean` (commit b982337), so
+that this file imports only Mathlib; Comparator compares them with the dependencies' own definitions through the
+theorems listed in comparator.json whose statements use them. AlternatingQuadratic's definitions come after
+TwistLevelTwo's own, just before the statements: `BandIndex/Defs.lean` and `TwistLevelTwo/Defs.lean` do not see its
+instance `neZero_of_fact_prime`, and the files that prove the statements do.
 -/
 
 namespace BandIndex
